@@ -1,0 +1,6 @@
+const rawnaaBtn = document.getElementById("rawnaaBtn");
+const rawnaaMsg = document.getElementById("rawnaaMsg");
+
+rawnaaBtn.addEventListener("click", function () {
+    rawnaaMsg.textContent = "Welcome to Rawnaa mohamed's research project (Section 64 | ID: 2500211)!";
+});
