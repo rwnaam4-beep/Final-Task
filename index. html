@@ -1,0 +1,52 @@
+here<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Research Project - Rawnaa Mohamed</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="rawnaa-wrapper">
+        <header class="rawnaa-header">
+            <div class="rawnaa-badge">Section 64 &bull; ID: 2500211</div>
+            <h1>[Main Research Title]</h1>
+            <p class="rawnaa-student">Prepared by: <strong>Rawnaa mohamed</strong></p>
+
+            <div class="rawnaa-controls">
+                <button id="rawnaaBtn">Display Welcome Message</button>
+                <div id="rawnaaMsg"></div>
+            </div>
+        </header>
+
+        <main class="rawnaa-content">
+            <article class="rawnaa-card">
+                <span class="step-num">01</span>
+                <h2>Introduction</h2>
+                <p>[Write your research introduction here...]</p>
+            </article>
+
+            <article class="rawnaa-card">
+                <span class="step-num">02</span>
+                <h2>Research Details</h2>
+                <p>[Write your main research details here...]</p>
+                <!-- If you have an image, uncomment below and set your image file name -->
+                <!-- <img src="image.jpg" alt="Research figure"> -->
+            </article>
+
+            <article class="rawnaa-card">
+                <span class="step-num">03</span>
+                <h2>Conclusion</h2>
+                <p>[Write your conclusion and findings here...]</p>
+            </article>
+        </main>
+
+        <footer class="rawnaa-footer">
+            <p>Rawnaa mohamed &mdash; Section 64 &mdash; Academic ID: 2500211 &copy; 2026</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
